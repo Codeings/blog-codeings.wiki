@@ -1,2 +1,2 @@
 Hola mundo
-![AWS](http://imgur.com/Mprs6bT)
+![AWS](http://i.imgur.com/Mprs6bT.jpg)
